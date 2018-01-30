@@ -5,14 +5,14 @@
 
 ### 1. Register
 
-Function Name : register()
-Request Type : POST
-URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/register
-Deployed to Firebase Cloud Functions [o]
-Logged Properly [o]
-Writes to DB [o]
-Status : 200 OK
-Data Format :
+Function Name : register() \\
+Request Type : POST \\
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/register \\
+Deployed to Firebase Cloud Functions [o] \\
+Logged Properly [o] \\
+Writes to DB [o] \\
+Status : 200 OK \\
+Data Format : \\
 {
 	"firstName" : "Eve",
 	"lastName" : "Hey",
