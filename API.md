@@ -17,7 +17,7 @@ Data Format :
 ### 2. Login
  
 Request Type : POST  
-Description : Logs in the user with given credential
+Description : Logs in the user with given credential  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/login  
 Data Format :  
 ```
@@ -32,7 +32,7 @@ Data Format :
 ### 4. Create Project
 
 Request Type : POST  
-Description : Creates a new project under the current user with input provided
+Description : Creates a new project under the current user with input provided  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/createProject  
 Data Format :  
 ```
@@ -47,7 +47,7 @@ Data Format :
 ### 5. Create Subproject
 
 Request Type : POST  
-Description : Creates a new subproject under set project with input provided 
+Description : Creates a new subproject under set project with input provided  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/createSubproject  
 Data Format :  
 ```
@@ -61,7 +61,7 @@ Data Format :
 ### 6. Create Task
 
 Request Type : POST  
-Description : Creates a new task under set subproject with input provided 
+Description : Creates a new task under set subproject with input provided  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/createTask  
 Data Format :  
 ```
