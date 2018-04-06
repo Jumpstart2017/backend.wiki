@@ -1,16 +1,9 @@
 # API
 
-## POST Methods
-
 ### 1. Register
 
-Function Name : register()  
 Request Type : POST  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/register  
-Deployed to Firebase Cloud Functions [o]  
-Logged Properly [o]  
-Writes to DB [o]  
-Status : 200 OK  
 Data Format :  
 ```
 {  
@@ -22,14 +15,10 @@ Data Format :
 ```
 
 ### 2. Login
-
-Function Name : login()  
+ 
 Request Type : POST  
+Description : Logs in the user with given credential
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/login  
-Deployed to Firebase Cloud Functions [o]  
-Logged Properly [o]  
-Writes to DB [-]  
-Status : 200 OK  
 Data Format :  
 ```
 {
@@ -37,3 +26,77 @@ Data Format :
 	"password": "thankyouforyourservice"
 }
 ```
+
+### 3. Log Out
+
+### 4. Create Project
+
+Request Type : POST  
+Description : Creates a new project under the current user with input provided
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/createProject  
+Data Format :  
+```
+{
+	"title" : "P4",
+	"deadline" : "2012-07-22",
+	"type" : 1,
+	"uid" : "5KpO5Zqbn4O1U28BItrm89c7UJn2"
+}
+```  
+  
+### 5. Create Subproject
+
+Request Type : POST  
+Description : Creates a new subproject under set project with input provided 
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/createSubproject  
+Data Format :  
+```
+{
+	"title" : "Sub2",
+	"deadline" : "2032-07-22",
+	"pid" : "-L8j7ZYZu7b9mVPXf0Vo"
+}
+```  
+
+### 6. Create Task
+
+Request Type : POST  
+Description : Creates a new task under set subproject with input provided 
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/createTask  
+Data Format :  
+```
+{
+	"title" : "Task2",
+	"deadline" : "2032-07-22",
+	"spid" : "-L8jCkT6l4FZx924urWL"
+}
+```  
+
+### 7. Get Project
+
+Request Type : POST  
+Description : Get all of the projects that belongs to a user  
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getprojects  
+Data Format :  
+```
+{
+	"uid" : "5KpO5Zqbn4O1U28BItrm89c7UJn2"
+}
+```  
+
+### 8. Get Project By Id
+Request Type : POST  
+Description : Get individual projects according by Project id  
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getprojectbyid  
+Data Format :  
+```
+{
+	"pid" : "-L8jCkT6l4FZx924urWL"
+}
+```  
+
+### 9. Get Videos
+
+Request Type : GET  
+Description : Get All of the videos  
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getvideos  
