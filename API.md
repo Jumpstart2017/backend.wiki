@@ -87,7 +87,7 @@ Data Format :
 ### 8. Get Project By Id
 Request Type : POST  
 Description : Get individual projects according by Project id  
-URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getprojectbyid  
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getprojectbyid2  
 Data Format :  
 ```
 {
@@ -100,3 +100,14 @@ Data Format :
 Request Type : GET  
 Description : Get All of the videos  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getvideos  
+
+### 10. Get Subproject By Id
+Request Type : POST  
+Description : Get individual subprojects according by Project id  
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getsubprojectbyid2  
+Data Format :  
+```
+{
+	"spid" : "-L9vA19ha8wZ5SLnEp3i"
+}
+```  
