@@ -103,11 +103,22 @@ URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getvideos
 
 ### 10. Get Subproject By Id
 Request Type : POST  
-Description : Get individual subprojects according by Project id  
+Description : Get individual subprojects according by subroject id  
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getsubprojectbyid2  
 Data Format :  
 ```
 {
 	"spid" : "-L9vA19ha8wZ5SLnEp3i"
+}
+```  
+
+### 11. Get Tasks by Id
+Request Type : POST  
+Description : Get individual tasks according by task id  
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/gettaskbyid1   
+Data Format :  
+```
+{
+	"tid" : "-Lzvb14ha_nEi3xk"
 }
 ```  
