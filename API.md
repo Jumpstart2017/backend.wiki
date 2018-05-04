@@ -133,3 +133,15 @@ Data Format :
 	"uid" : "5KpO5Zqbn4O1U28BItrm89c7UJn2"
 }
 ```  
+
+### 13. Update Task
+Request Type : PUT  
+Description : Changes a task's status to completed   
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getglobaltasks   
+Data Format :  
+```
+{
+	"tid" : "-Lzvb14ha_nEi3xk"
+}
+```  
+
