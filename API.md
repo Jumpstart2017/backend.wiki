@@ -125,7 +125,7 @@ Data Format :
 
 ### 12. Get Global Tasks
 Request Type : POST  
-Description : Get individual tasks according by user id
+Description : Get individual tasks according by user id   
 URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getglobaltasks   
 Data Format :  
 ```
