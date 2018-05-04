@@ -115,10 +115,21 @@ Data Format :
 ### 11. Get Tasks by Id
 Request Type : POST  
 Description : Get individual tasks according by task id  
-URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/gettaskbyid1   
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/gettaskbyid     
 Data Format :  
 ```
 {
 	"tid" : "-Lzvb14ha_nEi3xk"
+}
+```  
+
+### 12. Get Global Tasks
+Request Type : POST  
+Description : Get individual tasks according by user id
+URL : https://us-central1-jumpstart-f48ac.cloudfunctions.net/getglobaltasks   
+Data Format :  
+```
+{
+	"uid" : "5KpO5Zqbn4O1U28BItrm89c7UJn2"
 }
 ```  
